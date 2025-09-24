@@ -125,7 +125,7 @@ def f4():
 
     curs.execute('''
                  SELECT 
-                 COUNT(*)
+                 COUNT(*) AS "Количетво Студентов"
                  FROM student s
                  JOIN "group" g ON s.group_id = g.id
                  JOIN department d ON g.department_id = d.id
@@ -539,4 +539,5 @@ func_register = {
     '12': f12,
     '13': f13,
     '14': f14
+
 }
